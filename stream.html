@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamMW - Audio Streaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+    <!-- Professional Header Section -->
+    <header class="professional-header">
+        <!-- Top Row: Logo, Search, Social Icons -->
+        <div class="header-top">
+            <div class="container header-top-container">
+                <!-- Logo -->
+                <div class="header-logo">
+                    <i class="fas fa-music"></i>
+                    <span>StreamMW</span>
+                </div>
+                
+                <!-- Hamburger Menu for Mobile -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                
+                <!-- Search Form -->
+                <div class="header-search">
+                    <form class="search-form" id="headerSearchForm">
+                        <input type="text" class="search-input" placeholder="Search beats, producers..." id="headerSearchInput">
+                        <button type="submit" class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Row: Navigation Menu -->
+        <div class="header-bottom">
+            <div class="container">
+                <nav class="header-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="index.html#stream" class="nav-link">Stream</a></li>
+                        <li class="nav-item"><a href="index.html#buy" class="nav-link">Buy Beats</a></li>
+                        <li class="nav-item"><a href="index.html#genre-pricing" class="nav-link">Pricing</a></li>
+                        <li class="nav-item"><a href="index.html#team" class="nav-link">Team</a></li>
+                        <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+                        <li class="nav-item cart-item">
+                            <a href="#" class="nav-link cart-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stream Hero Section -->
+    <section class="hero stream-hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-text">STREAMING PLATFORM</span>
+                </div>
+                <h1 class="hero-title">Discover & Stream <span class="highlight">Premium Beats</span></h1>
+                <p class="hero-subtitle">Access our extensive library of high-quality beats across multiple genres. Stream unlimited tracks and find the perfect sound for your projects.</p>
+                <div class="hero-buttons">
+                    <a href="#hiphop" class="btn btn-primary">Hip Hop Beats</a>
+                    <a href="#trap" class="btn btn-secondary">Trap Beats</a>
+                </div>
+            </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Genre Navigation -->
+    <section class="genre-navigation">
+        <div class="container">
+            <div class="genre-tabs">
+                <a href="#hiphop" class="genre-tab active">Hip Hop</a>
+                <a href="#trap" class="genre-tab">Trap</a>
+                <a href="#rnb" class="genre-tab">R&B</a>
+                <a href="#afro" class="genre-tab">Afro Beats</a>
+                <a href="#pop" class="genre-tab">Pop</a>
+                <a href="#lofi" class="genre-tab">Lo-Fi</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hip Hop Beats Section -->
+    <section id="hiphop" class="stream-section">
+        <div class="container">
+            <h2>Hip Hop Beats</h2>
+            <p>Hard-hitting beats with deep basslines and crisp drums</p>
+            
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/808-banger.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>808 Banger</h3>
+                    <p>Producer: DJ MixMaster</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/808-banger.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/boom-bap-classic.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Boom Bap Classic</h3>
+                    <p>Producer: BeatMaker Pro</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/boom-bap-classic.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/west-coast-vibes.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>West Coast Vibes</h3>
+                    <p>Producer: SoulBeats</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/west-coast-vibes.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/street-symphony.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Street Symphony</h3>
+                    <p>Producer: Urban Sounds</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/street-symphony.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trap Beats Section -->
+    <section id="trap" class="stream-section">
+        <div class="container">
+            <h2>Trap Beats</h2>
+            <p>Modern trap sounds with heavy 808s and melodic synths</p>
+            
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/dark-trap.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Dark Trap</h3>
+                    <p>Producer: TrapLord</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/dark-trap.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/melodic-trap.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Melodic Trap</h3>
+                    <p>Producer: MelodyMaker</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/melodic-trap.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/pluggnb-fusion.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Pluggnb Fusion</h3>
+                    <p>Producer: SoundSculptor</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/pluggnb-fusion.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/hard-trap.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Hard Trap</h3>
+                    <p>Producer: BassDrop</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/hard-trap.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- R&B Beats Section -->
+    <section id="rnb" class="stream-section">
+        <div class="container">
+            <h2>R&B Beats</h2>
+            <p>Soulful and smooth beats perfect for singing over</p>
+            
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/soulful-nights.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Soulful Nights</h3>
+                    <p>Producer: RnB Vibes</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/soulful-nights.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/love-ballad.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Love Ballad</h3>
+                    <p>Producer: SmoothSounds</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/love-ballad.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/midnight-groove.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Midnight Groove</h3>
+                    <p>Producer: NightRider</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/midnight-groove.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/heartfelt.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Heartfelt</h3>
+                    <p>Producer: EmotionBeats</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/heartfelt.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Afro Beats Section -->
+    <section id="afro" class="stream-section">
+        <div class="container">
+            <h2>Afro Beats</h2>
+            <p>Vibrant and rhythmic beats inspired by African sounds</p>
+            
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/afro-fusion.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Afro Fusion</h3>
+                    <p>Producer: AfroKing</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/afro-fusion.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/amapiano-vibes.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Amapiano Vibes</h3>
+                    <p>Producer: PianoMaster</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/amapiano-vibes.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/afropiano.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Afropiano</h3>
+                    <p>Producer: FusionArtist</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/afropiano.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/tropical-rhythm.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Tropical Rhythm</h3>
+                    <p>Producer: IslandBeats</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/tropical-rhythm.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop Beats Section -->
+    <section id="pop" class="stream-section">
+        <div class="container">
+            <h2>Pop Beats</h2>
+            <p>Catchy and commercial beats for mainstream appeal</p>
+            
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/chart-topper.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Chart Topper</h3>
+                    <p>Producer: PopStar</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/chart-topper.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/dance-floor.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Dance Floor</h3>
+                    <p>Producer: ClubKing</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/dance-floor.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/synth-pop.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Synth Pop</h3>
+                    <p>Producer: RetroWave</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/synth-pop.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/radio-friendly.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Radio Friendly</h3>
+                    <p>Producer: HitMaker</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/radio-friendly.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lo-Fi Beats Section -->
+    <section id="lofi" class="stream-section">
+        <div class="container">
+            <h2>Lo-Fi Beats</h2>
+            <p>Chill and relaxing beats perfect for studying or relaxing</p>
+            
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/rainy-day.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Rainy Day</h3>
+                    <p>Producer: ChillVibes</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/rainy-day.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/coffee-shop.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Coffee Shop</h3>
+                    <p>Producer: StudyBeats</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/coffee-shop.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/late-night.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Late Night</h3>
+                    <p>Producer: NightOwl</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/late-night.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover" data-audio="audio/peaceful-mind.mp3">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Peaceful Mind</h3>
+                    <p>Producer: ZenBeats</p>
+                    <div class="music-controls">
+                        <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn like-btn"><i class="far fa-heart"></i></button>
+                        <button class="control-btn share-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                    <audio class="beat-audio" preload="none">
+                        <source src="audio/peaceful-mind.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <div class="audio-progress">
+                        <div class="progress-bar"></div>
+                        <div class="progress-handle"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>0:00</span>
+                        <span>0:00</span>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" class="volume-slider" min="0" max="100" value="100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-music"></i>
+                        <span>StreamMW</span>
+                    </div>
+                    <p>Your ultimate destination for streaming and buying beats.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#stream">Stream</a></li>
+                        <li><a href="index.html#buy">Buy</a></li>
+                        <li><a href="index.html#genre-pricing">Pricing</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 StreamMW. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

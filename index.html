@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamMW - Stream & Buy Beats</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+</head>
+<body>
+    <!-- Professional Header Section -->
+    <header class="professional-header">
+        <!-- Top Row: Logo, Search, Social Icons -->
+        <div class="header-top">
+            <div class="container header-top-container">
+                <!-- Logo -->
+                <div class="header-logo">
+                    <i class="fas fa-music"></i>
+                    <span>StreamMW</span>
+                </div>
+                
+                <!-- Hamburger Menu for Mobile -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                
+                <!-- Search Form -->
+                <div class="header-search">
+                    <form class="search-form" id="headerSearchForm">
+                        <input type="text" class="search-input" placeholder="Search beats, producers..." id="headerSearchInput">
+                        <button type="submit" class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+<!-- Bottom Row: Navigation Menu -->
+        <div class="header-bottom">
+            <div class="container">
+                <nav class="header-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="stream.html" class="nav-link">Stream</a></li>
+                        <li class="nav-item"><a href="#buy" class="nav-link">Buy Beats</a></li>
+                        <li class="nav-item"><a href="#genre-pricing" class="nav-link">Pricing</a></li>
+                        <li class="nav-item"><a href="#team" class="nav-link">Team</a></li>
+                        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                        <li class="nav-item cart-item">
+                            <a href="#" class="nav-link cart-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-text">PREMIUM BEATS PLATFORM</span>
+                </div>
+                <h1 class="hero-title">Elevate Your Music With <span class="highlight">Professional Beats</span></h1>
+                <p class="hero-subtitle">Stream & purchase high-quality beats from top producers worldwide. Perfect for artists, content creators, and music enthusiasts.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 class="stat-number">100+</h3>
+                        <p class="stat-label">Premium Beats</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">50+</h3>
+                        <p class="stat-label">Top Producers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">10K+</h3>
+                        <p class="stat-label">Happy Artists</p>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#stream" class="btn btn-primary">Start Streaming</a>
+                    <a href="#buy" class="btn btn-secondary">Browse Beats</a>
+                </div>
+                <div class="hero-trust">
+                    <p class="trust-text">Trusted by artists from 20+ countries</p>
+                    <div class="trust-logos">
+                        <span class="trust-logo">Spotify</span>
+                        <span class="trust-logo">YouTube</span>
+                        <span class="trust-logo">SoundCloud</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-device">
+                    <div class="device-screen">
+                        <div class="screen-content">
+                            <div class="music-wave">
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="device-base"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Stream Section -->
+    <section id="stream" class="stream-section">
+        <div class="container">
+            <h2>Discover & Enjoy Music</h2>
+            <p>Stream your favorite tracks or purchase albums from emerging and established artists</p>
+            
+            <div class="music-grid">
+                <div class="music-card">
+                    <div class="music-cover">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Hip Hop Beat #1</h3>
+                    <p>Producer: DJ MixMaster</p>
+                    <div class="music-controls">
+                        <button class="control-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn"><i class="fas fa-heart"></i></button>
+                        <button class="control-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>Trap Beat #2</h3>
+                    <p>Producer: BeatMaker Pro</p>
+                    <div class="music-controls">
+                        <button class="control-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn"><i class="fas fa-heart"></i></button>
+                        <button class="control-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                </div>
+                
+                <div class="music-card">
+                    <div class="music-cover">
+                        <i class="fas fa-play play-btn"></i>
+                    </div>
+                    <h3>R&B Vibes</h3>
+                    <p>Producer: SoulBeats</p>
+                    <div class="music-controls">
+                        <button class="control-btn"><i class="fas fa-play"></i></button>
+                        <button class="control-btn"><i class="fas fa-heart"></i></button>
+                        <button class="control-btn"><i class="fas fa-share"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section id="buy" class="buy-section">
+        <div class="container">
+            <h2>Buy Beats</h2>
+            <p>Purchase exclusive beats and licenses for your next project</p>
+            
+            <div class="beats-grid">
+                <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-shopping-cart cart-icon"></i>
+                    </div>
+                    <h3>Premium Hip Hop Beat</h3>
+                    <p>Producer: Urban Sounds</p>
+                    <div class="price">MK15,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Preview</button>
+                        <button class="btn btn-primary btn-small">Buy Now</button>
+                    </div>
+                </div>
+                
+                <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-shopping-cart cart-icon"></i>
+                    </div>
+                    <h3>Melodic Trap Beat</h3>
+                    <p>Producer: MelodyMaker</p>
+                    <div class="price">MK15,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Preview</button>
+                        <button class="btn btn-primary btn-small">Buy Now</button>
+                    </div>
+                </div>
+
+
+
+                 <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-shopping-cart cart-icon"></i>
+                    </div>
+                    <h3>AFRO, amapiano and AFropiano</h3>
+                    <p>Producer:</p>
+                    <div class="price">MK15,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Preview</button>
+                        <button class="btn btn-primary btn-small">Buy Now</button>
+                    </div>
+                </div>
+                
+                <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-shopping-cart cart-icon"></i>
+                    </div>
+                    <h3>Chill Lo-Fi Beat</h3>
+                    <p>Producer: ChillVibes</p>
+                    <div class="price">MK15,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Preview</button>
+                        <button class="btn btn-primary btn-small">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    
+    <!-- Genre Pricing Section -->
+    <section id="genre-pricing" class="buy-section">
+        <div class="container">
+            <h2>Genre Pricing</h2>
+            <p>Explore our competitive pricing across different music genres</p>
+            
+            <div class="beats-grid">
+                <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-tags cart-icon"></i>
+                    </div>
+                    <h3>Hip Hop Beats</h3>
+                    <p>Urban & Street Style</p>
+                    <div class="price">MK20,000 - MK40,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Learn More</button>
+                        <button class="btn btn-primary btn-small">Browse</button>
+                    </div>
+                </div>
+                
+                <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-tags cart-icon"></i>
+                    </div>
+                    <h3>Trap Beats</h3>
+                    <p>Modern & Heavy Bass</p>
+                    <div class="price">MK15,000 - MK30,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Learn More</button>
+                        <button class="btn btn-primary btn-small">Browse</button>
+                    </div>
+                </div>
+                
+                <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-tags cart-icon"></i>
+                    </div>
+                    <h3>Pop Beats</h3>
+                    <p>Mainstream & Catchy</p>
+                    <div class="price">MK12,000 - MK25,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Learn More</button>
+                        <button class="btn btn-primary btn-small">Browse</button>
+                    </div>
+                </div>
+                
+                <div class="beat-card">
+                    <div class="beat-cover">
+                        <i class="fas fa-tags cart-icon"></i>
+                    </div>
+                    <h3>R&B/Soul Beats</h3>
+                    <p>Soulful & Smooth</p>
+                    <div class="price">MK14,000 - MK28,000</div>
+                    <div class="beat-actions">
+                        <button class="btn btn-small">Learn More</button>
+                        <button class="btn btn-primary btn-small">Browse</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <h2>Our Team</h2>
+            <p>Meet the talented individuals behind StreamMW</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>BLACK TIGER</h3>
+                    <p>Founder & CEO</p>
+                    <ul>
+                        <li>Author</li>
+                        <li>Music Producer</li>
+                        <li>Web & APP Developer</li>\r
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://www.twitter.com"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.facebook.com"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.youtube.com"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>KONDWANI KAPICHI</h3>
+                    <p>Head of Music</p>
+                    <ul>
+                      <li>Computer Expert</li>
+                      <li>Co-founder and Chief Strategist of StreamMW</li> 
+                      <li>Producer and Music compuser</li>
+                      
+
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About StreamMW</h2>
+                    <p>StreamMW is a revolutionary platform connecting musicians, producers, and music enthusiasts worldwide. We provide a seamless experience for streaming and purchasing high-quality beats and music.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-music"></i>
+                            <h4>High-Quality Audio</h4>
+                            <p>All tracks are available in premium quality formats</p>
+                        </div>
+                        
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Secure Transactions</h4>
+                            <p>Safe and secure payment processing for all purchases</p>
+                        </div>
+                        
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <h4>Community Driven</h4>
+                            <p>Connect with producers and artists from around the world</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="stat-card">
+                        <h3>20+</h3>
+                        <p>Active Users</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100+</h3>
+                        <p>Beats Available</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>10+</h3>
+                        <p>Producers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Have questions? We'd love to hear from you</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>cupicsart@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+265-992-907-052</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Zomba, Malawi</p>
+                            <p>Lilongwe, Malawi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods Section -->
+    <section id="payment" class="payment-section">
+        <div class="container">
+            <h2>Payment Methods</h2>
+            <p>We support various payment methods commonly used in Malawi</p>
+            
+            <div class="payment-methods">
+                <div class="payment-method">
+                    <div class="payment-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Money</h3>
+                    <p>Pay with Airtel Money or TNM Mpamba</p>
+                    <ul class="payment-details">
+                        <li>Airtel Money: +265 992 907 052</li>
+                        <li>TNM Mpamba: +265 992 907 052</li>
+                    </ul>
+                </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Bank Transfer</h3>
+                    <p>Direct bank transfers to our account</p>
+                    <ul class="payment-details">
+                        <li>Bank: National Bank of Malawi</li>
+                        <li>Account Name: StreamMW</li>
+                        <li>Account Number: 001122334455</li>
+                    </ul>
+                </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Card Payments</h3>
+                    <p>Visa, Mastercard via Flutterwave</p>
+                    <ul class="payment-details">
+                        <li>Secure online payments</li>
+                        <li>International cards accepted</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="payment-security">
+                <h3>Secure Payments</h3>
+                <p>All transactions are encrypted and processed securely. Your payment information is never stored on our servers.</p>
+                <div class="security-icons">
+                    <i class="fas fa-shield-alt"></i>
+                    <i class="fas fa-lock"></i>
+                    <i class="fas fa-credit-card"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-music"></i>
+                        <span>StreamMW</span>
+                    </div>
+                    <p>Your ultimate destination for streaming and buying beats.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#stream">Stream</a></li>
+                        <li><a href="#buy">Buy</a></li>
+                        <li><a href="#genre-pricing">Pricing</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 StreamMW. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
